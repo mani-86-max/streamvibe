@@ -1,0 +1,14 @@
+# StreaVive
+
+A responsive streaming website built with HTML, CSS, and JavaScript.
+
+## Pages
+- Home
+- Movies (with genre filter)
+- Contact (with form validation)
+
+## Tech Used
+- HTML5, CSS3, JavaScript
+
+## How to Run
+Open `index.html` in your browser.

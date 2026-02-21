@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>StreamVibe - Movies</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">Stream<span>Vibe</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="movies.html">Movies</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE HEADING -->
+  <section class="page-header">
+    <h1>Browse Movies</h1>
+    <p>Find your next favourite watch</p>
+  </section>
+
+  <!-- FILTER BUTTONS -->
+  <section class="movies-section">
+    <div class="filter-btns">
+      <button class="filter-btn active" onclick="filterByGenre('all', this)">All</button>
+      <button class="filter-btn" onclick="filterByGenre('action', this)">Action</button>
+      <button class="filter-btn" onclick="filterByGenre('drama', this)">Drama</button>
+      <button class="filter-btn" onclick="filterByGenre('sci-fi', this)">Sci-Fi</button>
+      <button class="filter-btn" onclick="filterByGenre('thriller', this)">Thriller</button>
+    </div>
+
+    <!-- MOVIES GRID -->
+    <div class="movies-grid">
+
+      <div class="movie-card" data-genre="action">
+        <div class="movie-thumb action-bg"></div>
+        <h4>Dark Horizon</h4>
+        <span>Action • 2024</span>
+      </div>
+
+      <div class="movie-card" data-genre="sci-fi">
+        <div class="movie-thumb scifi-bg"></div>
+        <h4>Galaxy Lost</h4>
+        <span>Sci-Fi • 2024</span>
+      </div>
+
+      <div class="movie-card" data-genre="drama">
+        <div class="movie-thumb drama-bg"></div>
+        <h4>The Last Ocean</h4>
+        <span>Drama • 2023</span>
+      </div>
+
+      <div class="movie-card" data-genre="thriller">
+        <div class="movie-thumb thriller-bg"></div>
+        <h4>Neon City</h4>
+        <span>Thriller • 2024</span>
+      </div>
+
+      <div class="movie-card" data-genre="action">
+        <div class="movie-thumb action2-bg"></div>
+        <h4>Iron Fist</h4>
+        <span>Action • 2024</span>
+      </div>
+
+      <div class="movie-card" data-genre="drama">
+        <div class="movie-thumb drama2-bg"></div>
+        <h4>Silent Words</h4>
+        <span>Drama • 2023</span>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
